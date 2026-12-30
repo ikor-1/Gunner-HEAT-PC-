@@ -1,8 +1,12 @@
 {
   "id": "GHPC_Russian",
-  "name": "GHPC Russian",
+  "name": "GHPC Rusificator",
   "category": "systems",
   "version": "1.0.0",
-  "github": "",
-  "steam": ""
+  "date": "30.12.2026",
+  "author": "ZVerOboy125",
+  "description": "Русификатор Gunner, HEAT, PC! (GHPC): меню, интерфейс, брифинги, радиосообщения и субтитры.\nАвтор: ZVerOboy125.\nGitHub: https://github.com/ikor-1/Gunner-HEAT-PC-/tree/main/GHPC_Rusificator",
+  "github": "https://github.com/ikor-1/Gunner-HEAT-PC-/tree/main/GHPC_Rusificator",
+  "steam": "",
+  "image": "avatar_tricolor.png"
 }
