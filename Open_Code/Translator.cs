@@ -145,6 +145,12 @@ namespace GHPC_Russian
 
         internal static string MainMenuLabel(string original)
         {
+            if (!Ru.Enabled)
+            {
+                if (original == "Настройки") return "Settings";
+                if (original == "ОПЦИИ:") return "Settings:";
+                return null;
+            }
             if (original == "Settings") return "Настройки";
             if (original == "Settings:") return "ОПЦИИ:";
             return null;
