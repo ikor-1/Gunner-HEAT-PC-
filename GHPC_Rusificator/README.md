@@ -1,9 +1,18 @@
+## Автор и ссылки
+
+Автор: **ZVerOboy125**.
+
+- GitHub: [github.com/ikor-1](https://github.com/ikor-1)
+- GitHub проекта: [ikor-1/Gunner-HEAT-PC-](https://github.com/ikor-1/Gunner-HEAT-PC-/releases/tag/GHPC)
+- Steam: [steamcommunity.com/id/ZVerOboy125](https://steamcommunity.com/id/ZVerOboy125/)
+- Boosty (поддержка автора): [boosty.to/zveroboy125](https://boosty.to/zveroboy125)
+
 # GHPC Rusificator — русификатор Gunner, HEAT, PC!
 
 Русификатор для игры **Gunner, HEAT, PC!** (GHPC): меню, интерфейс, брифинги, радиосообщения и субтитры.
 
 Автор: **ZVerOboy125**.
-GitHub проекта: [ikor-1/Gunner-HEAT-PC- → GHPC_Rusificator](https://github.com/ikor-1/Gunner-HEAT-PC-/tree/main/GHPC_Rusificator)
+GitHub проекта: [ikor-1/Gunner-HEAT-PC- → GHPC_Rusificator](https://github.com/ikor-1/Gunner-HEAT-PC-/releases/tag/GHPC)
 
 ## Что сделано
 
@@ -83,15 +92,6 @@ GHPC_Rusificator/
 
 - Часть строк генерируется игрой динамически; их перевод сделан шаблонами, поэтому возможны отдельные неточности.
 - После обновления игры новые строки могут остаться на английском — сообщайте о них в Issues на GitHub.
-
-## Автор и ссылки
-
-Автор: **ZVerOboy125**.
-
-- GitHub: [github.com/ikor-1](https://github.com/ikor-1)
-- GitHub проекта: [ikor-1/Gunner-HEAT-PC-](https://github.com/ikor-1/Gunner-HEAT-PC-/tree/main/GHPC_Rusificator)
-- Steam: [steamcommunity.com/id/ZVerOboy125](https://steamcommunity.com/id/ZVerOboy125/)
-- Boosty (поддержка автора): [boosty.to/zveroboy125](https://boosty.to/zveroboy125)
 
 ## Лицензия
 
