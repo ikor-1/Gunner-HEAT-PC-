@@ -5,7 +5,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-[assembly: MelonInfo(typeof(GHPC_Russian.ModMain), "GHPC Russian", "1.0.0", "ZVerOboy125", null)]
+[assembly: MelonInfo(typeof(GHPC_Russian.ModMain), "GHPC Rusificator", "1.0.0", "ZVerOboy125", null)]
 [assembly: MelonGame(null, null)]
 
 namespace GHPC_Russian
